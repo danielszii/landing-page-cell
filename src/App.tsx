@@ -3,7 +3,6 @@ import Bento from './components/Bento'
 import Offer from './components/Offer'
 import Showcase from './components/Showcase'
 import Footer from './components/Footer'
-import FloatingWhats from './components/FloatingWhats'
 
 export default function App() {
   return (
@@ -13,7 +12,6 @@ export default function App() {
       <Offer />
       <Showcase />
       <Footer />
-      <FloatingWhats />
     </div>
   )
 }

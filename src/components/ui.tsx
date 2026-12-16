@@ -8,13 +8,8 @@ export function waLink(message: string) {
 
 export function Logo({ className = '' }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-[0.08em] font-display font-black tracking-tight leading-none ${className}`} aria-label="INUX">
-      <span aria-hidden>INU</span>
-      <svg aria-hidden viewBox="0 0 20 24" className="h-[0.78em] w-auto" strokeLinecap="square">
-        <line x1="17" y1="2" x2="3" y2="22" stroke="#fff" strokeWidth="4.6" />
-        <line x1="3" y1="2" x2="10" y2="12" stroke="#fff" strokeWidth="4.6" />
-        <line x1="10" y1="12" x2="17" y2="22" stroke="#3BB54A" strokeWidth="4.6" />
-      </svg>
+    <span className={`relative inline-block h-[1em] w-[3.8em] overflow-hidden ${className}`}>
+      <img src="/inux.png" alt="INUX" className="absolute left-1/2 top-1/2 w-[144%] max-w-none -translate-x-1/2 -translate-y-1/2" />
     </span>
   )
 }

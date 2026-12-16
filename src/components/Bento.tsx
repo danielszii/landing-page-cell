@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react'
-import { Arrow, Eyebrow, PhoneCase, waLink } from './ui'
+import { Arrow, Eyebrow, Logo, PhoneCase, waLink } from './ui'
 
 const COLORS = [
   { name: 'Lilás', hex: '#b9a6f0' },
@@ -117,7 +117,9 @@ export default function Bento() {
                 </div>
               </div>
               <PhoneCase className="w-17 -rotate-6 transition-colors duration-500 sm:w-28" art={{ background: color.hex }}>
-                <span className="absolute bottom-[12%] left-1/2 -translate-x-1/2 font-display text-[10px] font-black tracking-widest text-black/30">INUX</span>
+                <span className="absolute bottom-[12%] left-1/2 flex -translate-x-1/2 text-[10px] drop-shadow-sm">
+                  <Logo />
+                </span>
               </PhoneCase>
             </div>
           </Card>
