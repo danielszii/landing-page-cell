@@ -1,0 +1,10 @@
+{
+  "description": "Explore personalized INUX phone cases, MagSafe batteries, and accessories, then connect with a WhatsApp seller to customize and order in one click.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
