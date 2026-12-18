@@ -13,6 +13,11 @@
 *.tif                filter=lfs diff=lfs merge=lfs -text
 *.ico                filter=lfs diff=lfs merge=lfs -text
 *.webp               filter=lfs diff=lfs merge=lfs -text
+
+# Keep deployed images available even when the checkout skips Git LFS.
+public/inux.png      -filter -diff -merge -text
+public/vitrine/*.webp -filter -diff -merge -text
+src/assets/*.png     -filter -diff -merge -text
 *.psd                filter=lfs diff=lfs merge=lfs -text
 *.ai                 filter=lfs diff=lfs merge=lfs -text
 *.sketch             filter=lfs diff=lfs merge=lfs -text
